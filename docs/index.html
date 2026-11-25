@@ -51,283 +51,106 @@
 <body>
 <div class="wrap">
 
-  <h1>Informativa sulla privacy — BustaChiara</h1>
-  <div class="meta">Ultimo aggiornamento: 22/11/2026 &nbsp;·&nbsp; Versione: 1.4 (app BustaChiara 1.1.2 e successive; il punto 2.4 bis vale per tutte le analisi dal giorno della sua pubblicazione)</div>
+  <h1>Informativa sulla privacy di BustaChiara</h1>
+  <div class="meta">Versione 1.5 — aggiornata il 24/11/2026</div>
 
   <div class="summary">
-    <strong>In breve.</strong>
-    <ul>
-      <li>Non c'è registrazione e non c'è un account. Niente pubblicità, niente profilazione, niente statistiche su di Lei: il sito conta solo, come numeri per giorno e senza identificativi, quante volte le app controllano gli aggiornamenti e quanti aggiornamenti vengono scaricati (punto 2.10).</li>
-      <li><strong>Il PDF e la foto della busta paga non lasciano mai il telefono.</strong> L'app ne legge il testo sul telefono.</li>
-      <li>Prima di inviare qualcosa, l'app <strong>oscura sul telefono</strong> i suoi dati anagrafici e quelli dell'azienda (nome e cognome, codice fiscale, indirizzo e comune, data di nascita, IBAN e coordinate bancarie, matricola e codice dipendente, email, telefoni, nome dell'azienda e della banca, partita IVA e posizioni INPS e INAIL) e le parole che sceglie Lei. Con l'opzione <strong>Oscura le voci delicate</strong>, attiva in partenza, nasconde anche il nome delle voci su sindacato, salute, legge 104, congedi, cessione del quinto e pignoramenti. Le mostra il testo che parte e Lei può annullare.</li>
-      <li>Il testo oscurato passa dal nostro sito marketplace-apps.com all'intelligenza artificiale di Cloudflare, che lo analizza e <strong>non lo conserva né lo usa per addestrare</strong> i modelli. Anche il nostro sito non salva il testo.</li>
-      <li>Il nostro sito tiene <strong>solo il risultato dell'analisi</strong> (voci, importi, sintesi) <strong>per 15 minuti</strong>, nel caso la risposta non le arrivi e l'app riprovi: così riceve lo stesso risultato e l'analisi non viene contata due volte. Poi lo cancella (punto 2.4 bis).</li>
-      <li>Una busta paga può rivelare dati delicati (iscrizione al sindacato, malattia, permessi per la legge 104, maternità, cessione del quinto, pignoramenti). Per questo l'analisi parte <strong>solo con il suo consenso esplicito</strong>, che può ritirare quando vuole (punto 2.5).</li>
-      <li>Le buste analizzate restano <strong>solo sul telefono</strong>, finché non le cancella.</li>
-      <li>Per contare le analisi del mese il server salva solo un'impronta del telefono (non il suo nome, non il testo, non l'indirizzo IP) e la cancella 30 giorni dopo la fine del mese (punto 2.6).</li>
-    </ul>
+    <strong>In breve.</strong> BustaChiara funziona sul suo telefono. I dati che inserisce restano lì, salvo quando sceglie Lei una funzione che li invia (le trova al punto 3): non li vendiamo e non li usiamo per pubblicità. Non serve un account e il servizio è protetto: connessioni cifrate, nessuna pubblicità, nessun tracciamento. Proteggiamo i suoi diritti secondo il Regolamento europeo sulla protezione dei dati (GDPR) e siamo lieti di aiutarla: ci scriva quando vuole.
   </div>
 
-  <h2>1. Titolare del trattamento</h2>
+  <h2>1. Chi è il titolare</h2>
   <p>
-    Hubert Montero / Sviluppatore indipendente / BustaChiara<br />
+    Hubert Montero, sviluppatore indipendente — marketplace-apps.com<br />
     Email: <a href="mailto:premium@marketplace-apps.com">premium@marketplace-apps.com</a>
   </p>
-  <p>Per qualsiasi questione relativa ai suoi dati può scrivere all'indirizzo qui sopra. Non è stato nominato un responsabile della protezione dei dati (DPO).</p>
 
-  <h2>2. Quali dati tratta l'app</h2>
+  <h2>2. Dove restano i suoi dati</h2>
+  <p>I dati che inserisce in BustaChiara (le buste paga analizzate con mese, voci, importi e totali, l'etichetta che sceglie, le parole da oscurare e le sue scelte nelle impostazioni) sono salvati <strong>solo sul suo telefono</strong>, nella memoria riservata all'app. Il PDF e la foto della busta non vengono salvati e non lasciano il telefono.</p>
+  <p>Alcuni dati di una busta paga possono riguardare la salute o l'iscrizione a un sindacato (per esempio malattia, permessi per la legge 104, trattenuta sindacale): sul telefono restano come tutti gli altri e arrivano all'analisi solo se la sceglie Lei, con il suo consenso (punto 3).</p>
 
-  <h3>2.1 La busta paga che carica</h3>
-  <p>
-    Può scegliere un <strong>PDF</strong> del cedolino oppure, solo nell'app Android, una <strong>foto</strong>. L'app non chiede il permesso della fotocamera: la foto la sceglie dalla galleria o la scatta con l'app fotocamera del telefono, che passa a BustaChiara solo quella foto.
-  </p>
+  <h2>3. Quando l'app usa internet</h2>
+  <p>L'app si collega a internet solo per queste funzioni:</p>
   <ul>
-    <li>Del PDF l'app legge il testo sul telefono. Il file non viene inviato a nessuno.</li>
-    <li>Della foto l'app legge il testo sul telefono con il riconoscimento del testo di Google ML Kit, che funziona sul dispositivo. Poi <strong>cancella la copia temporanea della foto</strong>. La foto non viene inviata a nessuno, né a noi né a Google.</li>
-  </ul>
-  <p>
-    ML Kit, per funzionare, invia a Google dati tecnici di diagnostica: modello e sistema operativo del telefono, nome e versione dell'app, tempi di elaborazione, formato e dimensione dell'immagine, un identificativo dell'installazione. Google dichiara che questi dati non contengono l'immagine e non vengono passati a terzi (<a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener">pagina di Google su ML Kit</a>). Se usa solo i PDF, ML Kit non viene usato.
-  </p>
-
-  <h3>2.2 Oscuramento sul telefono</h3>
-  <p>Prima di qualsiasi invio, l'app cerca nel testo e sostituisce con un segnaposto (per esempio <code>[CODICE FISCALE]</code>):</p>
-  <ul>
-    <li>l'<strong>intestazione anagrafica</strong>: le righe con nome, codice fiscale, indirizzo, data di nascita e IBAN, e la riga dei valori sotto di esse;</li>
-    <li>la <strong>data di nascita</strong> vicino alla scritta "nascita" o ai suoi dati anagrafici;</li>
-    <li><strong>indirizzi e CAP</strong>;</li>
-    <li>il <strong>codice fiscale</strong>, l'<strong>IBAN</strong> e la <strong>matricola</strong>;</li>
-    <li>le <strong>coordinate bancarie</strong> nel formato ABI, CAB e numero di conto (dalla versione 1.0.1 dell'app), dovunque compaiano nella busta;</li>
-    <li>dalla versione 1.0.1 anche quando la busta mette i dati anagrafici lontano dalle loro etichette: il <strong>nome e cognome</strong> sulla riga del codice fiscale, il <strong>nome dell'azienda</strong> e della banca (forme societarie come S.r.l. o S.p.A.), la <strong>via</strong>, il <strong>comune</strong> (anche nelle voci dell'addizionale comunale), le date più vecchie di 15 anni vicino ai dati anagrafici e le <strong>posizioni INPS e INAIL</strong> (dalla 1.0.2 anche quando il nome sta su una riga a parte o le posizioni sono scritte senza barra o con il trattino);</li>
-    <li>il codice fiscale o la <strong>partita IVA dell'azienda</strong> e le sue <strong>posizioni INPS e INAIL</strong>;</li>
-    <li>indirizzi <strong>email</strong> e numeri di <strong>telefono</strong>;</li>
-    <li>le <strong>parole da oscurare sempre</strong> che imposta Lei, per esempio il suo nome e cognome o il nome dell'azienda. Queste parole restano salvate solo sul telefono.</li>
-  </ul>
-  <p>
-    <strong>Oscura le voci delicate</strong> (opzione attiva in partenza, può spegnerla nelle Impostazioni): l'app riconosce sul telefono le voci che riguardano sindacato, malattia o ricovero, legge 104, maternità, paternità e congedi, cessione del quinto, pignoramenti e deleghe, e ne sostituisce la descrizione con un'etichetta neutra (per esempio <code>[VOCE DELICATA 1]</code>). Gli importi restano, perché servono ai conti; la spiegazione di quelle voci gliela dà il glossario dell'app, sul telefono.
-  </p>
-  <p>
-    Poi le mostra <strong>l'anteprima del testo che verrà inviato</strong>, con le parti oscurate evidenziate. Se qualcosa non la convince, può aggiungere parole da oscurare o annullare: senza la sua conferma non parte niente.
-  </p>
-  <div class="attenzione">
-    <strong>L'oscuramento automatico può non riconoscere tutto</strong>, per esempio un indirizzo, una data di nascita o un nome scritto in modo insolito. Controlli sempre l'anteprima prima di confermare.
-  </div>
-
-  <h3>2.3 Cosa può restare nel testo</h3>
-  <p>
-    Anche dopo l'oscuramento il testo contiene le voci e gli importi della busta, che servono per l'analisi. Se spegne l'opzione <strong>Oscura le voci delicate</strong>, o se l'app non riconosce una voce, alcune voci possono rivelare <strong>dati personali particolari</strong> (art. 9 del Regolamento UE 2016/679, GDPR), per esempio:
-  </p>
-  <ul>
-    <li>una <strong>trattenuta sindacale</strong>, che rivela l'iscrizione a un sindacato;</li>
-    <li>giorni di <strong>malattia</strong>, infortunio o ricovero, che riguardano la salute;</li>
-    <li>permessi per la <strong>legge 104</strong>, che possono riguardare la sua salute o quella di un familiare;</li>
-    <li>congedi di <strong>maternità</strong> o paternità;</li>
-    <li>una <strong>cessione del quinto</strong> o un <strong>pignoramento</strong>, che riguardano la sua situazione economica.</li>
-  </ul>
-  <p>
-    Anche con l'opzione attiva, importi, giorni e ore restano visibili e possono far intuire qualcosa. Possono comparire anche informazioni su familiari, come le detrazioni per familiari a carico. Per questo l'analisi parte solo con il suo consenso esplicito (punto 2.5).
-  </p>
-
-  <h3>2.4 Analisi con l'intelligenza artificiale</h3>
-  <ol>
-    <li><strong>Il testo oscurato va al nostro sito.</strong> L'app invia il solo testo oscurato, il numero di pagine e se viene da un PDF o da una foto al nostro sito. L'app invia sempre l'impronta del telefono descritta al punto 2.6. Con Premium invia anche il token di attivazione del piano: contiene l'indirizzo email dell'acquirente, il piano e le date di scadenza ed è firmato dal nostro server delle licenze. Il sito lo usa solo per verificare il piano e non lo salva.</li>
-    <li><strong>L'intelligenza artificiale lo legge.</strong> Il sito passa il testo a <strong>Cloudflare Workers AI</strong>, che risponde con le voci, i totali e una breve sintesi in formato strutturato. Cloudflare dichiara che per le normali richieste a Workers AI non conserva il testo né la risposta dopo aver dato la risposta e che <strong>non li usa per addestrare modelli di intelligenza artificiale</strong> (<a href="https://developers.cloudflare.com/workers-ai/platform/privacy/" target="_blank" rel="noopener">pagina privacy di Workers AI</a>). Cloudflare conserva solo dati tecnici (per esempio orario, modello usato, dimensione della richiesta), senza il contenuto.</li>
-    <li><strong>Il testo non resta sul server.</strong> Il nostro sito non salva il testo che invia: lo inoltra e restituisce il risultato all'app. Il <strong>risultato</strong> invece resta salvato per 15 minuti, come spiegato al punto 2.4 bis. I fornitori dell'infrastruttura (Vercel e Cloudflare) possono tenere per breve tempo registri tecnici delle richieste (indirizzo IP, orario, esito), senza il testo.</li>
-    <li><strong>I conti li fa l'app.</strong> I controlli (per esempio se il netto torna con competenze e trattenute) e il glossario delle voci sono calcolati sul telefono, non dall'intelligenza artificiale. Le spiegazioni scritte dall'intelligenza artificiale, per le voci che il glossario non conosce, sono marcate come <em>spiegazione automatica</em>.</li>
-  </ol>
-  <p>L'intelligenza artificiale può sbagliare a leggere una voce o un importo: confronti sempre il risultato con il cedolino.</p>
-
-  <h3>2.4 bis Il risultato resta sul server per 15 minuti</h3>
-  <p>
-    <strong>Perché.</strong> Su una busta di più pagine l'analisi può richiedere qualche minuto. Se nel frattempo la connessione cade o l'app smette di aspettare, l'analisi può essere già finita sul server senza che il risultato le arrivi. Per questo il sito tiene il risultato per 15 minuti: se riprova con la stessa busta dallo stesso telefono o browser, le restituisce quel risultato senza rifare l'analisi e <strong>senza contarla una seconda volta</strong> nel limite del mese.
-  </p>
-  <p><strong>Cosa salva.</strong> Solo il risultato dell'analisi, cioè quello che poi vede nell'app:</p>
-  <ul>
-    <li>mese e anno della busta, contratto (CCNL), qualifica, livello e percentuale di part-time, se scritti nella busta;</li>
-    <li>le voci con codice, descrizione, quantità e importi, la categoria e le eventuali spiegazioni automatiche;</li>
-    <li>contributi, fisco, ferie e permessi, TFR, totali e netto;</li>
-    <li>la breve sintesi e gli avvisi di lettura.</li>
-  </ul>
-  <p>
-    Il risultato viene dal testo già oscurato sul telefono: i dati che l'app ha oscurato (nome, codice fiscale, IBAN e gli altri del punto 2.2) lì non ci sono, e con l'opzione <strong>Oscura le voci delicate</strong> attiva le voci delicate compaiono solo come <code>[VOCE DELICATA 1]</code>. Però, come per il testo (punto 2.3), <strong>se l'opzione è spenta o l'app non riconosce una voce</strong>, il risultato può contenere voci che rivelano dati particolari (per esempio una trattenuta sindacale o giorni di malattia), e se l'oscuramento non ha riconosciuto un dato può contenere anche quello.
-  </p>
-  <p>
-    <strong>Cosa non salva.</strong> Il testo della busta, il PDF o la foto, il suo indirizzo IP, l'impronta del telefono in chiaro e il token di attivazione.
-  </p>
-  <p>
-    <strong>Come lo ritrova.</strong> Il risultato è salvato sotto una chiave ricavata con una funzione di hash e una chiave segreta da tre elementi: il nome dell'app, l'impronta del telefono (punto 2.6) e il testo oscurato. Dalla chiave non si risale né al telefono né al testo; il sito ritrova il risultato solo se arriva di nuovo <strong>la stessa busta dallo stesso telefono o browser</strong>. Non conosciamo il suo nome, ma per la legge questo resta un dato personale in forma pseudonimizzata (considerando 26 del GDPR), e lo trattiamo come tale.
-  </p>
-  <p>
-    <strong>Dove e chi vi accede.</strong> Nel database del sito su <strong>Supabase</strong>, con server nell'Unione europea (Irlanda), in un archivio senza accesso pubblico: la legge solo il server di marketplace-apps.com, per restituirle il risultato. Nessuna pagina del sito, nemmeno quelle di amministrazione, lo mostra. Il titolare, come gestore del database, potrebbe tecnicamente vederlo, ma non lo consulta e non lo usa per altri scopi (niente statistiche, niente addestramento, niente controlli sul suo conto).
-  </p>
-  <p>
-    <strong>Per quanto tempo.</strong> Dopo 15 minuti il risultato non viene più restituito a nessuno. La riga viene cancellata alla prima analisi successiva che arriva al sito (di chiunque) e comunque dalla pulizia automatica che gira una volta al giorno: quindi resta nel database <strong>al massimo circa un giorno</strong>, ma dopo i primi 15 minuti non è più usata.
-  </p>
-  <p>
-    <strong>Base giuridica.</strong> È una parte della stessa analisi che chiede Lei: si basa sullo stesso <strong>consenso esplicito</strong> del punto 2.5 (art. 9, par. 2, lett. a, e art. 6, par. 1, lett. a, GDPR). Se ritira il consenso l'app non invia più niente e quindi non si salvano nuovi risultati; quelli già salvati spariscono da soli entro i tempi indicati qui sopra.
-  </p>
-
-  <h3>2.5 Il suo consenso</h3>
-  <p>
-    La prima volta che avvia un'analisi l'app le mostra una schermata che spiega cosa viene inviato e le chiede il <strong>consenso esplicito</strong>, con una casella da spuntare (non spuntata in partenza) e il pulsante di conferma. Senza consenso l'analisi non parte; può comunque tenere l'app e il suo glossario.
-  </p>
-  <p>
-    Può <strong>ritirare il consenso in qualsiasi momento</strong> dalle Impostazioni: da quel momento l'app non invia più nulla. Il ritiro non rende illecite le analisi già fatte (art. 7, par. 3, GDPR) e non cancella le buste già salvate sul telefono, che può eliminare Lei.
-  </p>
-
-  <h3>2.6 Conteggio dell'analisi gratuita</h3>
-  <p>
-    Il piano gratuito comprende 1 analisi al mese e Premium fino a 30. Per farli rispettare l'app invia, a ogni analisi, un'<strong>impronta del telefono</strong>: un codice ricavato con una funzione di hash dal nome dell'app e dall'identificativo Android, poi accorciato. <strong>L'identificativo Android non viene mai inviato in chiaro</strong> e l'impronta è diversa per ogni app. Nella versione web, al posto dell'impronta, l'app usa un codice casuale salvato nel browser. Con Premium il server controlla anche che l'impronta coincida con il telefono indicato nel token di attivazione.
-  </p>
-  <p>
-    Per contare le analisi il server salva solo un'impronta di quel codice (un hash con una chiave segreta), il mese e il numero di analisi fatte. In questo conteggio non ci sono il testo, il risultato, il token né il suo indirizzo IP. Questi conteggi si cancellano <strong>30 giorni dopo la fine del mese</strong> a cui si riferiscono.
-  </p>
-
-  <h3>2.7 Archivio delle buste sul telefono</h3>
-  <p>
-    Le buste analizzate vengono salvate nella memoria privata dell'app, in un database che solo BustaChiara può leggere: mese e anno, un'etichetta facoltativa che scrive Lei (per esempio il nome del datore), il nome del file, le voci con gli importi, i totali, contributi, fisco, ferie e permessi, TFR, il risultato dell'analisi e le spiegazioni. Il PDF e la foto non vengono salvati.
-  </p>
-  <p>Nelle impostazioni restano anche le parole da oscurare, la scelta sul consenso e il numero di analisi del mese.</p>
-  <p><strong>Questi dati non vengono trasmessi a nessuno.</strong> Non possiamo leggerli e non possiamo recuperarli se li perde.</p>
-
-  <h3>2.8 Confronto, storico ed esportazione (Premium)</h3>
-  <p>
-    Il confronto tra due mesi e lo storico dell'anno sono calcolati sul telefono con le buste che ha già salvato: non parte nessuna nuova richiesta. Il riepilogo in PDF viene creato sul telefono; se lo condivide, lo fa Lei con l'app che sceglie.
-  </p>
-
-  <h3>2.9 Attivazione di Premium sul telefono</h3>
-  <p>La chiave Premium vale al massimo su <strong>2 telefoni</strong>. Per far rispettare questo limite, quando attiva la chiave l'app si collega al nostro server delle licenze (un servizio su Cloudflare gestito da noi) e invia:</p>
-  <ul>
-    <li>la <strong>chiave di licenza</strong>, che al suo interno contiene l'indirizzo email dell'acquirente, il piano e la data di scadenza;</li>
-    <li>l'<strong>impronta del telefono</strong> descritta al punto 2.6.</li>
-  </ul>
-  <p>La stessa richiesta viene ripetuta in automatico quando l'attivazione va rinnovata, al massimo ogni 30 giorni e solo se il telefono è connesso. Il server risponde con un'attivazione firmata che l'app verifica sul telefono, anche senza connessione.</p>
-  <p>Il server delle licenze <strong>non conserva la sua email</strong> né la chiave in chiaro. Conserva soltanto: l'hash della chiave; l'impronta del telefono; il piano (per esempio se si tratta della prova); la data di attivazione e quella dell'ultimo rinnovo; se cambia telefono, la data dell'ultima sostituzione automatica (una ogni 30 giorni); se una chiave viene bloccata (per esempio dopo un rimborso o un abuso), l'hash di quella chiave. La prova si può attivare una sola volta per telefono. Il pulsante <strong>Disattiva su questo telefono</strong>, nella schermata Premium, cancella dal server la riga di quel telefono.</p>
-  <p>L'identificativo Android si legge solo per l'attivazione di Premium e per il conteggio delle analisi, mai per pubblicità o statistiche.</p>
-
-  <h3>2.10 Aggiornamenti dell'app</h3>
-  <p>All'avvio e dalle impostazioni l'app controlla, collegandosi ai nostri server, se c'è una nuova versione e, se c'è, scarica il pacchetto dai server del nostro fornitore di archiviazione (Cloudflare). È Lei a confermare l'installazione. Queste richieste non contengono dati delle sue buste né identificativi del telefono o della licenza.</p>
-  <p>Il sito non salva l'indirizzo IP né altri dati di queste richieste: tiene solo numeri per giorno, cioè quante volte le app hanno chiesto la versione (sono aperture, non persone) e quanti aggiornamenti sono stati scaricati, per app e versione. Da questi numeri non si può risalire a nessuno. Anche dal server delle licenze ricaviamo solo numeri complessivi per app (per esempio quante attivazioni e quante vendite), senza vedere impronte, chiavi o email. Come per ogni pagina web, i fornitori dell'infrastruttura (Vercel per il sito, Cloudflare per i file) ricevono l'indirizzo IP, il tipo di client (User-Agent) e l'orario della richiesta e li tengono nei loro registri tecnici per i tempi previsti dai loro servizi.</p>
-
-  <h3>2.11 Versione web</h3>
-  <p>BustaChiara si può usare anche dal browser, dalle pagine di marketplace-apps.com. Nella versione web:</p>
-  <ul>
-    <li>si possono caricare solo PDF (niente foto); il testo viene letto nel browser e oscurato come nell'app;</li>
-    <li>le buste salvate restano <strong>solo nel browser che usa</strong>; se cancella i dati del sito o cambia browser, non le ritrova;</li>
-    <li>il codice casuale per il conteggio dell'analisi gratuita è salvato nel browser (punto 2.6);</li>
-    <li>un cookie tecnico ricorda che ha letto l'avviso iniziale;</li>
-    <li>se attiva Premium, la chiave si verifica sul server del marketplace, che apre una <strong>sessione</strong> legata al browser con un cookie tecnico. Il server conserva l'impronta del codice di sessione, l'impronta della chiave, l'app, il piano, la scadenza, l'email contenuta nella chiave e la data in cui la sessione è stata aperta; massimo <strong>2 sessioni</strong> per chiave (aprendone una terza, la più vecchia viene chiusa e cancellata).</li>
-  </ul>
-  <p><strong>Sessione web e recesso.</strong> La data in cui la sessione viene aperta serve anche come prova di quando ha iniziato a usare Premium: se al pagamento ha chiesto di iniziare subito e poi recede entro 14 giorni, tratteniamo solo la parte proporzionale ai giorni trascorsi dall'attivazione (art. 57, comma 3, del Codice del consumo e condizioni di vendita di marketplace-apps.com), e come attivazione nella versione web contiamo la sessione più vecchia che risulta per quella chiave. L'email contenuta nella chiave ci permette di collegare la sessione al suo acquisto. Base giuridica: esecuzione del contratto (art. 6, par. 1, lett. b, GDPR) e legittimo interesse a poter dimostrare quanta parte del servizio è stata fornita (art. 6, par. 1, lett. f). Le sessioni si cancellano 30 giorni dopo la scadenza della licenza (quelle senza scadenza dopo 400 giorni) e subito se la chiave viene bloccata dopo un rimborso per recesso.</p>
-    <p><strong>Conteggio del tempo d'uso.</strong> Mentre la versione web è aperta e la scheda è in primo piano, il browser invia al sito, a intervalli regolari, un segnale con il nome dell'app, l'etichetta del link social che ha usato per arrivare (se c'è) e un codice casuale creato per quella scheda; quando la scheda non è più visibile, il browser invia un ultimo segnale di pausa. Il segnale non contiene nulla di ciò che fa o scrive nell'app e serve solo a contare quante persone usano la versione web in quel momento e per quanto tempo (per fasce di durata). Il codice è conservato nella memoria di sessione del browser, non in un cookie, e si cancella quando chiude la scheda; sul server viene cancellato entro 6 minuti dall'ultimo segnale e restano solo conteggi per giorno, app, social e fascia di durata. L'indirizzo IP serve solo a proteggere il servizio dagli abusi: resta nella memoria temporanea del server per pochi minuti e non viene salvato (come per qualsiasi pagina, Vercel, che ospita il sito, lo vede nei suoi registri tecnici). Base giuridica: legittimo interesse a misurare in forma aggregata l'uso delle versioni web (art. 6, par. 1, lett. f, GDPR); poiché il codice serve solo alle nostre statistiche aggregate, secondo le Linee guida del Garante su cookie e altri strumenti di tracciamento (10 giugno 2021) non è necessario il consenso previsto dall'art. 122 del Codice privacy.</p>
-<p>I dettagli sui cookie del sito sono nell'<a href="https://marketplace-apps.com/it/privacy">informativa di marketplace-apps.com</a>.</p>
-
-  <h3>2.12 Permessi Android</h3>
-  <ul>
-    <li><strong>Internet</strong>: per l'analisi, l'attivazione di Premium e gli aggiornamenti.</li>
-    <li><strong>Installazione degli aggiornamenti</strong>: per proporle l'installazione della nuova versione scaricata; Android le chiede sempre conferma.</li>
-  </ul>
-  <p>L'app non chiede i permessi di fotocamera, posizione, rubrica, microfono o messaggi.</p>
-
-  <h3>2.13 Cosa l'app NON fa</h3>
-  <ul>
-    <li>non invia il PDF o la foto della busta a nessun server;</li>
-    <li>non conserva sui server il testo delle buste; il risultato dell'analisi resta sul server solo per 15 minuti, per le richieste ripetute (punto 2.4 bis), e poi viene cancellato;</li>
-    <li>non raccoglie statistiche di utilizzo su di Lei e non usa strumenti di analisi o pubblicità (il sito conta solo, come numeri anonimi per giorno, le aperture e gli aggiornamenti: punto 2.10);</li>
-    <li>non crea profili e non prende decisioni automatiche che la riguardano;</li>
-    <li>non si collega al suo datore di lavoro, all'INPS, all'Agenzia delle Entrate o ai suoi conti.</li>
+    <li><strong>Aggiornamenti</strong>: l'app controlla se c'è una versione nuova e, se c'è, la scarica dal sito; non invia i dati che ha inserito né la sua email. Come per ogni collegamento a internet, i fornitori vedono l'indirizzo IP del telefono; noi non lo salviamo.</li>
+    <li><strong>Acquisto di Premium</strong>: il pagamento avviene su PayPal. Riceviamo la sua email e i dati dell'ordine per inviarle la chiave e per gli obblighi fiscali.</li>
+    <li><strong>Attivazione di Premium</strong>: l'app invia la chiave (che contiene l'email usata per l'acquisto) e un codice del telefono creato dall'app (non contiene il suo nome né il suo numero), per controllare che la chiave sia valida e usata sui dispositivi consentiti. Mai i dati che ha inserito nell'app.</li>
+    <li><strong>Versione web</strong>: i dati restano nel suo browser. Usiamo solo cookie tecnici, necessari alla versione web: non serve il suo consenso. Nessun cookie di pubblicità o di profilazione. Il sito conta in forma aggregata quanto resta aperta la versione web, senza cookie e senza identificarla.</li>
+    <li><strong>Analisi con l'intelligenza artificiale</strong> (analisi della busta paga): solo se la sceglie Lei. Prima dell'invio l'app oscura sul telefono i dati che la identificano (per esempio nome, codice fiscale, indirizzo, IBAN e dati dell'azienda) e, se l'opzione «Oscura le voci delicate» è attiva, il nome delle voci delicate; poi le mostra il testo che parte e può annullare. L'oscuramento automatico può non riconoscere tutto: controlli sempre il testo prima di confermare. Il testo oscurato viene inviato per il tempo dell'analisi e poi non viene conservato, salvo il risultato per 15 minuti perché possa riprenderlo se la risposta non le arriva; poi il risultato viene cancellato, al più tardi entro un giorno. Non viene usato per addestrare l'intelligenza artificiale. Il risultato è una proposta da confrontare sempre con la busta paga: lo controlla Lei. L'app non prende decisioni al posto suo. Il piano gratuito comprende 1 analisi al mese, Premium fino a 30.<br />
+      Prima della prima analisi le chiediamo il consenso; può revocarlo quando vuole dalle impostazioni (Impostazioni → Ritira il consenso all'analisi).</li>
+    <li><strong>Lettura del testo da foto</strong>: la foto viene letta sul telefono e non viene inviata a nessuno. Il componente di Google che legge il testo invia a Google dati tecnici di funzionamento, non la foto: Google li tratta come titolare autonomo, secondo la propria informativa. Se carica un PDF, il componente non viene usato.</li>
   </ul>
 
-  <h2>3. Base giuridica e finalità</h2>
+  <h2>4. Cosa BustaChiara non fa</h2>
+  <ul>
+    <li>Non ha account né registrazione.</li>
+    <li>Non mostra pubblicità e non fa profilazione.</li>
+    <li>Non usa strumenti di tracciamento o di statistica di terzi, salvo quanto indicato per la lettura del testo da foto.</li>
+    <li>Non vende e non cede i suoi dati a nessuno.</li>
+    <li>Non legge contatti, messaggi, posizione o altre app, e non si collega al suo datore di lavoro, all'INPS o ai suoi conti.</li>
+    <li>Non prende decisioni basate solo su un trattamento automatico che abbiano effetti giuridici su di Lei o che la riguardino in modo simile (art. 22 GDPR).</li>
+  </ul>
+
+  <h2>5. Perché trattiamo i pochi dati che riceviamo</h2>
   <div class="tab">
   <table>
-    <tr><th>Finalità</th><th>Dati</th><th>Base giuridica</th></tr>
-    <tr><td>Analisi della busta con l'intelligenza artificiale</td><td>Testo oscurato della busta, che può contenere dati particolari; impronta del telefono e, con Premium, token di attivazione</td><td><strong>Consenso esplicito</strong> (art. 9, par. 2, lett. a, e art. 6, par. 1, lett. a, GDPR), revocabile in ogni momento</td></tr>
-    <tr><td>Risultato dell'analisi tenuto 15 minuti, per restituirlo se l'app riprova senza contare di nuovo l'analisi (punto 2.4 bis)</td><td>Risultato dell'analisi (voci, importi, sintesi), che può contenere dati particolari; chiave pseudonimizzata</td><td><strong>Consenso esplicito</strong> dato per l'analisi (art. 9, par. 2, lett. a, e art. 6, par. 1, lett. a, GDPR), revocabile in ogni momento</td></tr>
-    <tr><td>Conteggio delle analisi (1 al mese gratis, fino a 30 con Premium)</td><td>Impronta del telefono, mese, numero di analisi</td><td>Legittimo interesse (art. 6, par. 1, lett. f) a prevenire abusi del piano gratuito e del limite mensile. Usiamo solo un'impronta, il mese e un numero, cancellati dopo 30 giorni: riteniamo che non prevalgano sui suoi diritti. Può opporsi (punto 6)</td></tr>
-    <tr><td>Vendita della chiave e invio via email dopo il pagamento</td><td>Email, dati della transazione</td><td>Contratto (art. 6, par. 1, lett. b) e obblighi fiscali (art. 6, par. 1, lett. c)</td></tr>
-    <tr><td>Attivazione di Premium (massimo 2 telefoni o 2 sessioni web per chiave)</td><td>Hash della chiave, impronta, piano, date</td><td>Contratto di licenza (art. 6, par. 1, lett. b)</td></tr>
-    <tr><td>Prevenzione degli abusi delle licenze (una prova per telefono, un cambio di telefono ogni 30 giorni, chiavi bloccate)</td><td>Solo hash e date</td><td>Legittimo interesse (art. 6, par. 1, lett. f) a prevenire usi fraudolenti; può opporsi (punto 6)</td></tr>
-    <tr><td>Prova dell'inizio dell'uso di Premium nella versione web, per calcolare l'eventuale rimborso proporzionale in caso di recesso entro 14 giorni (punto 2.11)</td><td>Data di apertura delle sessioni web, impronta della chiave, email nella chiave</td><td>Contratto (art. 6, par. 1, lett. b) e legittimo interesse a poter dimostrare quanta parte del servizio è stata fornita (art. 6, par. 1, lett. f)</td></tr>
-    <tr><td>Conteggio del tempo d'uso della versione web (punto 2.11)</td><td>Codice casuale della scheda, nome dell'app, eventuale etichetta del link social; restano solo numeri aggregati</td><td>Legittimo interesse (art. 6, par. 1, lett. f) a misurare in forma aggregata l'uso della versione web; può opporsi (punto 6)</td></tr>
-    <tr><td>Aggiornamenti e sicurezza dell'app</td><td>Indirizzo IP, tipo di client e orario nei registri tecnici dei fornitori, versione dell'app; il sito ne ricava solo numeri per giorno senza identificativi</td><td>Legittimo interesse (art. 6, par. 1, lett. f)</td></tr>
+    <tr><th>Dati</th><th>Perché</th><th>Base giuridica</th></tr>
+    <tr><td>Email e ordine</td><td>inviarle la chiave e rispettare gli obblighi fiscali</td><td>contratto e obbligo di legge (art. 6.1 b e c GDPR)</td></tr>
+    <tr><td>Chiave e codice del telefono</td><td>attivare Premium e proteggerlo da usi non consentiti</td><td>contratto e legittimo interesse (art. 6.1 b e f)</td></tr>
+    <tr><td>Indirizzo IP e dati tecnici del collegamento</td><td>far funzionare e proteggere il servizio</td><td>legittimo interesse (art. 6.1 f)</td></tr>
+    <tr><td>Email della chiave e data di inizio d'uso sul web</td><td>dimostrare da quando usa Premium in caso di recesso</td><td>contratto e legittimo interesse (art. 6.1 b e f)</td></tr>
+    <tr><td>Numero di analisi del mese, legato al codice del telefono (nella versione web, del browser)</td><td>rispettare il limite del piano</td><td>legittimo interesse (art. 6.1 f)</td></tr>
+    <tr><td>Testo oscurato della busta paga e risultato tenuto per 15 minuti</td><td>fornirle l'analisi che ha chiesto</td><td>contratto e consenso (art. 6.1 b e a); per i dati sulla salute e sull'iscrizione a un sindacato, consenso esplicito (art. 9.2 a)</td></tr>
+    <tr><td>Messaggi e richieste che ci scrive</td><td>risponderle</td><td>contratto, se riguarda l'acquisto; altrimenti legittimo interesse a rispondere a chi ci scrive (art. 6.1 b e f)</td></tr>
+    <tr><td>Gli stessi messaggi, dopo la risposta</td><td>poter dimostrare quanto ci siamo detti in caso di contestazione</td><td>legittimo interesse a tutelarci (art. 6.1 f)</td></tr>
   </table>
   </div>
-  <p>Le buste salvate sul telefono le tratta Lei, sul suo dispositivo: noi non le riceviamo. Non usiamo i suoi dati per marketing o profilazione.</p>
+  <p>Darci questi dati è facoltativo. Senza l'email d'acquisto non possiamo inviarle la chiave; senza la chiave e il codice del telefono Premium non si attiva. Archivio, glossario e conti si usano senza inviarci i dati che inserisce.</p>
 
-  <h2>4. Per quanto tempo restano</h2>
+  <h2>6. Per quanto tempo</h2>
   <ul>
-    <li><strong>PDF e foto</strong>: non lasciano il telefono; la copia temporanea della foto si cancella subito dopo la lettura del testo.</li>
-    <li><strong>Testo inviato per l'analisi</strong>: non conservato, né da noi né da Cloudflare; serve solo per la risposta.</li>
-    <li><strong>Risultato dell'analisi sul nostro server</strong>: restituito solo nei primi 15 minuti; cancellato alla prima analisi successiva o con la pulizia giornaliera, quindi al massimo circa un giorno (punto 2.4 bis). Cloudflare non conserva la risposta.</li>
-    <li><strong>Conteggio delle analisi</strong> (impronta, mese, numero): fino a 30 giorni dopo la fine del mese a cui si riferisce.</li>
-    <li><strong>Token di attivazione inviato con l'analisi</strong>: non conservato; serve solo a verificare il piano.</li>
-    <li><strong>Registri tecnici dei fornitori</strong> (IP, orario, esito, senza testo): per i tempi brevi previsti dai fornitori.</li>
-    <li><strong>Numeri giornalieri di aperture e aggiornamenti</strong> (per app e versione, senza IP né identificativi): non sono dati personali; restano finché servono a capire quanto sono usate le app.</li>
-    <li><strong>Attivazioni sul server delle licenze</strong>: finché la licenza è in uso; si cancellano subito con «Disattiva su questo telefono», o comunque dopo 90 giorni senza rinnovo. Prove: 12 mesi. Data dell'ultimo cambio di telefono: 60 giorni. Hash delle chiavi bloccate: finché servono.</li>
-    <li><strong>Sessioni della versione web</strong> (con l'email contenuta nella chiave e la data di apertura): fino alla scadenza della licenza o finché non vengono chiuse da una più recente; si cancellano 30 giorni dopo la scadenza della licenza (quelle senza scadenza dopo 400 giorni) e subito se la chiave viene bloccata dopo un rimborso per recesso.</li>
-    <li><strong>Dati di acquisto</strong>: 10 anni, per obblighi fiscali.</li>
-    <li><strong>Buste salvate sul telefono o nel browser</strong>: finché non le cancella o non disinstalla l'app.</li>
+    <li>Dati sul telefono: finché non li cancella o disinstalla l'app.</li>
+    <li>PDF e foto della busta: non escono dal telefono e l'app non li conserva.</li>
+    <li>Contenuto analizzato: non conservato; il risultato viene restituito per 15 minuti e poi cancellato, al più tardi entro un giorno.</li>
+    <li>Numero di analisi del mese: cancellato 30 giorni dopo la fine del mese.</li>
+    <li>Registrazione dell'ordine per inviarle la chiave: 90 giorni.</li>
+    <li>Dati della vendita: restano nel conto PayPal del venditore per 10 anni, come richiesto dalle norme sulla conservazione dei documenti fiscali (art. 2220 codice civile).</li>
+    <li>Attivazioni: finché la licenza è in uso; cancellate entro 90 giorni dall'ultimo utilizzo (prova gratuita: 12 mesi).</li>
+    <li>Indirizzo IP: noi non lo salviamo; i fornitori lo tengono per il breve tempo previsto dai loro servizi.</li>
+    <li>Dati della sessione web: fino alla scadenza della licenza, poi cancellati entro 30 giorni.</li>
+    <li>Messaggi e richieste: se ha acquistato, li conserviamo per 1 anno (licenza mensile), 3 anni (annuale) o 5 anni (triennale) dall'ultimo messaggio, e comunque non oltre 26 mesi dalla scadenza della licenza se questa data viene prima: è il tempo in cui potrebbe nascere una contestazione sulla licenza. Se non ha acquistato, 12 mesi dall'ultimo messaggio, per seguire eventuali richieste successive. Se è in corso una contestazione, li conserviamo fino alla sua conclusione. Le richieste sui suoi diritti e le nostre risposte seguono gli stessi tempi.</li>
   </ul>
 
-  <h2>5. Destinatari e trasferimenti</h2>
-  <p>Ci serviamo di questi fornitori, che trattano i dati per nostro conto (responsabili del trattamento, art. 28 GDPR), salvo dove indicato:</p>
+  <h2>7. A chi arrivano i dati</h2>
+  <p>Non diamo i suoi dati a nessuno per scopi propri.</p>
   <ul>
-    <li><strong>Cloudflare</strong> (Stati Uniti): intelligenza artificiale che analizza il testo oscurato (Workers AI), server delle licenze, database delle attivazioni, file degli aggiornamenti;</li>
-    <li><strong>Vercel</strong> (Stati Uniti): hosting di marketplace-apps.com e della versione web, compreso il passaggio del testo verso l'intelligenza artificiale e il passaggio del download degli aggiornamenti;</li>
-    <li><strong>Supabase</strong> (database nell'Unione europea, Irlanda): sessioni Premium della versione web, conteggio delle analisi e risultati delle analisi tenuti 15 minuti (punto 2.4 bis);</li>
-    <li><strong>Resend</strong> (Stati Uniti): invio dell'email con la chiave;</li>
-    <li><strong>Google</strong> (Stati Uniti): dati tecnici di diagnostica di ML Kit, solo se carica una foto (punto 2.1);</li>
-    <li><strong>PayPal (Europe) S.à r.l. et Cie, S.C.A.</strong> (Lussemburgo): pagamento, come titolare autonomo.</li>
+    <li><strong>Fornitori di servizi informatici che trattano i dati per nostro conto</strong> (art. 28 GDPR): Cloudflare (Stati Uniti), Vercel (Stati Uniti), Supabase (società con sede a Singapore; dati conservati nell'Unione europea), Resend (Stati Uniti).</li>
+    <li><strong>Titolari autonomi</strong>, ciascuno con la propria informativa: PayPal, Google.</li>
   </ul>
-  <p>
-    Alcuni fornitori hanno sede negli Stati Uniti o usano infrastrutture in più Paesi, quindi i dati possono essere trattati fuori dall'Unione europea. Il trasferimento si basa sulla decisione di adeguatezza della Commissione europea per le aziende aderenti all'EU-U.S. Data Privacy Framework (decisione di esecuzione (UE) 2023/1795, art. 45 GDPR) oppure sulle clausole contrattuali tipo approvate dalla Commissione (art. 46 GDPR), secondo quanto indicato da ciascun fornitore.
-  </p>
-  <p>Non vendiamo né cediamo i suoi dati a nessuno.</p>
+  <p><strong>Trasferimenti fuori dall'Unione europea</strong>: Cloudflare, Vercel e Resend aderiscono al quadro UE-USA sulla protezione dei dati (Data Privacy Framework), riconosciuto adeguato dalla Commissione europea; per Supabase valgono le clausole contrattuali standard approvate dalla Commissione europea. Può chiederci copia delle garanzie a <a href="mailto:premium@marketplace-apps.com">premium@marketplace-apps.com</a>.</p>
 
-  <h2>6. I suoi diritti</h2>
-  <p>Il GDPR le riconosce il diritto di accedere ai suoi dati, correggerli, cancellarli, limitarne il trattamento, opporsi, riceverli in un formato leggibile e ritirare il consenso.</p>
-  <div class="tab">
-  <table>
-    <tr><th>Diritto</th><th>Come</th></tr>
-    <tr><td>Accesso e rettifica (artt. 15 e 16)</td><td>Le buste salvate sono tutte visibili nell'archivio dell'app. Per i dati della licenza (per esempio l'email) ci scriva.</td></tr>
-    <tr><td>Cancellazione (art. 17)</td><td>Può eliminare una busta dall'archivio o disinstallare l'app per cancellare tutto. Per la licenza usi «Disattiva su questo telefono» o ci scriva.</td></tr>
-    <tr><td>Revoca del consenso (art. 7, par. 3)</td><td>Dalle Impostazioni, in qualsiasi momento.</td></tr>
-    <tr><td>Limitazione e opposizione (artt. 18 e 21)</td><td>Ci scriva per i trattamenti basati sul legittimo interesse.</td></tr>
-    <tr><td>Portabilità (art. 20)</td><td>Con Premium può esportare il riepilogo in PDF; per i dati della licenza ci scriva.</td></tr>
-    <tr><td>Reclamo</td><td>Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) o l'autorità del Paese in cui risiede.</td></tr>
-  </table>
-  </div>
-  <p>Il testo delle buste non resta sui nostri server: non possiamo quindi mostrarglielo né cancellarlo, perché non lo abbiamo. Il risultato tenuto per 15 minuti (punto 2.4 bis) non possiamo distinguerlo dagli altri, perché non sappiamo quale sia il suo (lo ritrova solo il sito, quando arriva di nuovo la stessa busta dallo stesso telefono), ma si cancella da solo nei tempi indicati in quel punto.</p>
+  <h2>8. I suoi diritti</h2>
+  <p>Il GDPR le garantisce di poter accedere ai suoi dati, correggerli, cancellarli, limitarne l'uso, opporsi e riceverli in un formato leggibile.</p>
+  <ul>
+    <li>Per i dati sul telefono lo fa <strong>direttamente dall'app</strong>: vede tutte le buste nella sezione Buste, con Premium ne crea un riepilogo in PDF con il pulsante «Riepilogo in PDF» nella busta, ne elimina una dal menu della busta (Elimina) o tutte da Impostazioni → Elimina tutte le buste, oppure disinstalla l'app. Per togliere l'attivazione: Impostazioni → Piano → Disattiva su questo telefono.</li>
+    <li>Nella versione web i dati restano nel suo browser: li cancella eliminando i dati del sito dalle impostazioni del browser.</li>
+    <li>Per i pochi dati che riceviamo noi, ci scriva a <a href="mailto:premium@marketplace-apps.com">premium@marketplace-apps.com</a>: le rispondiamo entro un mese. Per trovarli più in fretta può indicarci la chiave di licenza o scriverci dall'email dell'acquisto.</li>
+    <li>Può revocare in qualsiasi momento un consenso dato, senza conseguenze su quanto fatto prima.</li>
+    <li>Se ritiene che i suoi diritti non siano rispettati, può presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</li>
+  </ul>
+  <p><strong>Diritto di opposizione.</strong> Quando trattiamo dati per un nostro legittimo interesse (proteggere le licenze, tenere sicuro il servizio), può opporsi quando vuole scrivendo a <a href="mailto:premium@marketplace-apps.com">premium@marketplace-apps.com</a>. Smettiamo, salvo motivi legittimi prevalenti che le spiegheremo.</p>
 
-  <h2>7. Sicurezza</h2>
-  <p>
-    Tutte le comunicazioni avvengono in HTTPS. I dati sono salvati nella memoria privata dell'app, che Android isola dalle altre app; sui telefoni moderni con blocco schermo attivo questa memoria è cifrata dal sistema. Le consigliamo di tenere attivo il blocco schermo e aggiornato il sistema operativo.
-  </p>
+  <h2>9. Sicurezza</h2>
+  <p>I dati sul telefono stanno nella memoria riservata all'app, protetta dal sistema operativo. Le comunicazioni con i nostri servizi sono cifrate. Le consigliamo di tenere attivo il blocco schermo e aggiornato il telefono.</p>
 
-  <h2>8. Minori</h2>
-  <p>L'app è pensata per lavoratori maggiorenni e non è destinata a minori di 18 anni.</p>
+  <h2>10. Minori</h2>
+  <p>BustaChiara è destinata a persone maggiorenni (18 anni) e non raccoglie consapevolmente dati di minori.</p>
 
-  <h2>9. L'app non è consulenza del lavoro né fiscale</h2>
-  <div class="attenzione">
-    <p style="margin-top:0">BustaChiara è uno strumento informativo: spiega le voci della busta paga e controlla che i conti tornino con i numeri scritti sul documento. Non è consulenza del lavoro né fiscale e non sostituisce il consulente del lavoro.</p>
-    <p>L'app non dice se una busta è giusta o sbagliata, non calcola quanto le spetta e non ricalcola tasse o contributi. Se un conto non torna, chieda spiegazioni all'ufficio paghe, al sindacato, a un patronato o a un consulente del lavoro.</p>
-    <p style="margin-bottom:0">I valori di legge citati nel glossario (aliquote, soglie) sono indicati con la fonte e possono cambiare: vale sempre la norma in vigore.</p>
-  </div>
+  <h2>11. Avvertenza</h2>
 
-  <h2>10. Distribuzione e pagamento</h2>
-  <p>
-    BustaChiara è distribuita solo tramite <a href="https://marketplace-apps.com">marketplace-apps.com</a>, non tramite Google Play; l'APK è firmato digitalmente. Android può mostrare un avviso durante l'installazione: è normale per le app installate fuori dal Play Store.
-  </p>
-  <p>
-    Premium si acquista sul sito con un pagamento una tantum (30 giorni o 1 anno), senza rinnovo automatico. Quando tocca "Vai al pagamento" si apre il browser su una pagina di PayPal: i dati di pagamento li dà a PayPal, non a noi, e <strong>non vediamo mai i dati della sua carta o del suo conto</strong> (<a href="https://www.paypal.com/privacy">informativa di PayPal</a>). Dopo il pagamento riceve via email la chiave. Usiamo l'email solo per inviarle la chiave e per l'assistenza.
-  </p>
+  <p>BustaChiara spiega la busta paga e fa stime basate sul documento che carica: non è consulenza del lavoro, fiscale o legale. Per verifiche o contestazioni si rivolga al suo datore di lavoro, a un consulente del lavoro o al suo sindacato.</p>
 
-  <h2>11. Modifiche a questa informativa</h2>
-  <p>Se cambieremo l'informativa in modo sostanziale, per esempio inviando altri dati o usando un altro fornitore di intelligenza artificiale, glielo mostreremo all'apertura dell'app e, se serve, le chiederemo di nuovo il consenso. La data in cima indica l'ultimo aggiornamento.</p>
-
-  <h2>12. Contatti</h2>
-  <p><a href="mailto:premium@marketplace-apps.com">premium@marketplace-apps.com</a></p>
-  <p>Rispondiamo entro un mese, come previsto dall'art. 12 GDPR.</p>
+  <h2>12. Modifiche</h2>
+  <p>Se questa informativa cambia, la nuova versione è pubblicata qui con la data.</p>
 
   <footer>© 2026 Hubert Montero — BustaChiara</footer>
 
